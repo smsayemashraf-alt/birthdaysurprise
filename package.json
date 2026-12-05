@@ -1,0 +1,9 @@
+{
+  "name": "birthday-note",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Little Note for Your Day - a birthday site with a private live editor",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
